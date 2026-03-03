@@ -1,0 +1,2 @@
+# Zero-Trust-Conditional-Access-Architecture-for-Hybrid-Microsoft-365-Environment
+This project demonstrates the design and implementation of a production style Conditional Access security framework for a 500 user hybrid Active Directory and Entra ID environment. The objective was to eliminate legacy authentication exposure, enforce device compliance, and reduce privileged access attack surface using risk based controls.
