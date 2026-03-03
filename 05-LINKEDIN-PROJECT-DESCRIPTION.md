@@ -1,6 +1,5 @@
 # LinkedIn Project Description
 
-Use this as your project summary. It reads like production work, not a tutorial.
 
 ---
 
